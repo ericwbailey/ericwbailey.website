@@ -12,7 +12,7 @@ tags:
   - Color
   - Inclusion
   - User Queries
-attribution: "Thank you to <a href='https://www.soren.work/'>Soren Hamby</a> and <a href='https://janmaarten.com/'>Jan Maarten for their feedback and ideas."
+attribution: "Thank you to <a href='https://www.soren.work/'>Soren Hamby</a> and <a href='https://janmaarten.com/'>Jan Maarten</a> for their feedback and ideas."
 share:
   facebookDescription: "An enabled switch toggle."
   twitterDescription: "An enabled switch toggle."
