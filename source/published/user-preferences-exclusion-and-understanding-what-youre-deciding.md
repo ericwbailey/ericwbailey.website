@@ -111,7 +111,7 @@ In opposition to this artificially-applied constraint, **conferring the ability 
 
 ### Profitability
 
-Another main job of designers working in the private sector is to enable the creation of profit, and profitability is impacted by usability. To that point, poor usability leads to less profitability if your product is actively competing in the market.
+Another main job of designers working in the private sector is to enable the creation and continuation of profit, and profitability is impacted by usability. To that point, poor usability leads to less profitability if your product is actively competing in the market.
 
 Consequently, choosing to limit usability also chooses to limit profitability. Here, in the context of lucrative [SaaS](https://en.wikipedia.org/wiki/Software_as_a_service) contracts I would like to call out both [the tyranny of the majority](https://en.wikipedia.org/wiki/Tyranny_of_the_majority) and also the correlations between [age, disability](https://social.desa.un.org/issues/disability/disability-issues/ageing-and-disability), and [decision-making power](https://www.kornferry.com/insights/this-week-in-leadership/the-graying-corner-office).
 
