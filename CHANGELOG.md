@@ -10,6 +10,9 @@ A [project backlog](https://github.com/ericwbailey/ericwbailey.website/projects/
 - Design updates
 - Performance optimizations
 
+## v1.5.113 - 2026-12-02
+- Add [User preferences, exclusion, and understanding what you’re deciding](https://ericwbailey.website/published/user-preferences-exclusion-and-understanding-what-youre-deciding/)
+
 ## v1.5.112 - 2026-11-05
 - Add [Making Immersive LLM Chat Experiences More Accessible](https://www.smashingmagazine.com/2026/11/making-immersive-llm-chat-experiences-more-accessible/)
 
