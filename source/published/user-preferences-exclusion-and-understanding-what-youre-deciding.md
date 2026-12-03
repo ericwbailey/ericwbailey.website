@@ -2,7 +2,7 @@
 layout: "layouts/post.njk"
 title: User preferences, exclusion, and understanding what you’re deciding
 source: ericwbailey.website
-excerpt: "Just because a user preference exists does not mean someone who could benefit from it is using it."
+excerpt: "Just because a user preference exists does not mean someone who could benefit from it is using it"
 date: 2026-12-02
 year: 2026
 tags:
@@ -77,7 +77,7 @@ More abstractly, this response enables a designer avoiding deeper inquiry into t
 
 The reason why a low-contrast-experience-as-default is a non-starter is obvious if you understand [what the spirit of WCAG is getting at](https://www.w3.org/TR/WCAG22/#distinguishable). It is also why a website offering an increased contrast theme switcher using color values in the UI that are too low contrast is also not a viable approach.
 
-That reason is content in its default state may be unable to be perceived. And **if it cannot be seen, it cannot be read or used**. It’s as simple as that.
+That reason is low contrast content in its default state may be unable to be perceived. And **if it cannot be seen, it cannot be read or used**. It’s as simple as that.
 
 These examples, and other related ones compels a change of mindset.
 
