@@ -41,7 +41,7 @@ For the uninitiated, [user preferences are different modes you can set in your o
 
 <figure
   role="figure"
-  aria-label="Note that these right click menu options are different for different browsers, that the native menu can exist outside the browser’s viewport, and that this sweatshirt is incredible.">
+  aria-label="The reduced transparency user preference on macOS.">
   <img
     alt="A switch toggle with a label that reads, 'Reduce transparency' set to the on position. A border is drawn around it to both call attention to it and distinguish it from the rest of the macOS Accessibility system preferences. Screenshot."
     loading="lazy"
