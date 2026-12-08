@@ -19,13 +19,23 @@ eleventyNavigation:
   order: 42
 ---
 
+<div class="warning">
+  <p>
+    Update: <a href="https://blog.joinmastodon.org/2026/12/mastodon-5.0/">Mastodon overhauled its UI in early December of 2026</a>, and my <a href="https://blog.joinmastodon.org/2026/12/mastodon-5.0/">new set of styling instructions is far terser</a> due to this update. Here's how it looks now:
+    <img
+      alt="Mastodon's home feed UI, with a mininal dark text on a white background treatment. Borders and background colors have been removed to make the experience even more minimal-looking and accentuate the feed content. The sidebar has had navigation options removed to make its utility more focused. Cropped screenshot"
+      loading="lazy"
+      src="{{ '/img/posts/i-restyled-my-mastodon-instance/mastodon-version-5.png' | url }}" />
+  </p>
+</div>
+
 More than one thing can be true at the same time. For this post, it’s that:
 
 1. Have recently felt a lack of control in many of aspects of my life,
 1. I’m still technically a designer, and that
 1. I like CSS a lot.
 
-Because of this, I’ve found [a new worry stone](https://ethanmarcotte.com/wrote/let-a-website-be-a-worry-stone/): my [Mastodon instance](https://social.ericwbailey.website/explore). 
+Because of this, I’ve found [a new worry stone](https://ethanmarcotte.com/wrote/let-a-website-be-a-worry-stone/): my [Mastodon instance](https://social.ericwbailey.website/explore).
 
 ## Updated visuals
 
@@ -45,11 +55,11 @@ And this is how it now looks:
   loading="lazy"
   src="{{ '/img/posts/i-restyled-my-mastodon-instance/mastodon-new.png' | url }}" />
 
-I used to use a [Stylus browser extension](https://add0n.com/stylus.html) to tweak the visuals of my Mastodon experience. For some unknown reason it stopped working. In going to fix it, I figured I could instead: 
+I used to use a [Stylus browser extension](https://add0n.com/stylus.html) to tweak the visuals of my Mastodon experience. For some unknown reason it stopped working. In going to fix it, I figured I could instead:
 
 1. Use an existing, baked-in instance feature,
-1. Make the styling automatically work on any device that I log into, and also 
-1. Turn what I see into what others can see. 
+1. Make the styling automatically work on any device that I log into, and also
+1. Turn what I see into what others can see.
 
 If you run a Mastodon instance you can tweak its CSS MySpace-style via a setting buried deep in Mastodon’s preferences. It is located in **Administration**, then the **Server Settings** subpage, then the **Appearance** category located within that.
 
@@ -60,7 +70,7 @@ If you run a Mastodon instance you can tweak its CSS MySpace-style via a setting
 
 ## Let’s talk about code
 
-[The CSS I wrote](https://gist.github.com/ericwbailey/dab7fa46fc03beaa011abc5864a49ddc) isn’t pretty. 
+[The CSS I wrote](https://gist.github.com/ericwbailey/dab7fa46fc03beaa011abc5864a49ddc) isn’t pretty.
 
 I’m sure I could dig through Mastodon’s source code, chase down [the higher-order logic](https://github.com/mastodon/mastodon/tree/main/app/javascript/styles), and then construct something more elegant. However, the tangled nest of selectors, comments, and `!important`s I wrote are good enough to get the job done. And that’s just fine for my immediate use case.
 
@@ -74,7 +84,7 @@ It’s interesting to go spelunking in someone else’s code, and then try and r
 
 One thing I immediately noticed is that Mastodon ships [Sass source maps](https://sass-lang.com/documentation/cli/dart-sass/#source-maps) to production, so you can see what declarations are coming from where. This, in turn, helps me construct a better picture of **how** they made what they made, as well as potentially **why** they made the choices they did.
 
-It also has the hallmarks of a large open source project. There’s certain areas that feel like they’ve been developed in isolation, and other areas that feel like part of a larger, more organized vision. 
+It also has the hallmarks of a large open source project. There’s certain areas that feel like they’ve been developed in isolation, and other areas that feel like part of a larger, more organized vision.
 
 There’s also some interesting, slightly dated front-of-the frontend technical choices to contend with. An example is the boost button, which uses [a background image SVG data URI](https://css-tricks.com/data-uris/) to achieve its animation effect. Compare to the other post button icons, which use an icon font.
 
@@ -90,9 +100,9 @@ There’s also some interesting, slightly dated front-of-the frontend technical 
   </figcaption>
 </figure>
 
-To get around this, I wound up having to use [a brightness filter](https://gist.github.com/ericwbailey/dab7fa46fc03beaa011abc5864a49ddc#file-mastodon-css-L584) to ensure every icon—regardless of the technique used to generate it—gets the same visual treatment. 
+To get around this, I wound up having to use [a brightness filter](https://gist.github.com/ericwbailey/dab7fa46fc03beaa011abc5864a49ddc#file-mastodon-css-L584) to ensure every icon—regardless of the technique used to generate it—gets the same visual treatment.
 
-This approach is a little hacky. It is also a great example of **CSS’ versatility and ability to work with other technology’s constraints** when wielded by an experienced practitioner. 
+This approach is a little hacky. It is also a great example of **CSS’ versatility and ability to work with other technology’s constraints** when wielded by an experienced practitioner.
 
 Another fun thing I do is conditionally making the post button into [a floating action button on smaller screens](https://gist.github.com/ericwbailey/dab7fa46fc03beaa011abc5864a49ddc#file-mastodon-css-L325), and then [inject an icon into it](https://gist.github.com/ericwbailey/dab7fa46fc03beaa011abc5864a49ddc#file-mastodon-css-L318):
 
@@ -103,7 +113,7 @@ Another fun thing I do is conditionally making the post button into [a floating 
 
 ## Let’s talk about choice
 
-Mastodon chose a human-friendly, [BEM](https://getbem.com/introduction/)-style approach for its class names. They also chose to allow instance owners to be able to provide their own styling. 
+Mastodon chose a human-friendly, [BEM](https://getbem.com/introduction/)-style approach for its class names. They also chose to allow instance owners to be able to provide their own styling.
 
 These choices mean that I, as a consumer of their technology, can make modifications to their UI. It also means I can make these modifications with a relatively high degree of confidence.
 
@@ -112,16 +122,16 @@ These choices mean that I, as a consumer of their technology, can make modificat
 <span class="display-name__account">…</span>
 ```
 
-Compare this to services like Twitter, Bluesky, and Threads. The robot-friendly class names these services use prioritize code optimization. 
+Compare this to services like Twitter, Bluesky, and Threads. The robot-friendly class names these services use prioritize code optimization.
 
 ```html
 <!-- Uhhh -->
 <span class="css-1qaijid r-bcqeeo r-qvutc0 r-poiln3" style="text-overflow: unset;">…</span>
 ```
 
-My options are a lot more limited as a consumer of these other technologies. 
+My options are a lot more limited as a consumer of these other technologies.
 
-Because of the choices these platforms made, I typically need to find an errant, more stable attribute declaration in the code instead. Then, the hope is that it provides enough of a surface area to modify what I need to (`aria-label` declarations are helpful here). 
+Because of the choices these platforms made, I typically need to find an errant, more stable attribute declaration in the code instead. Then, the hope is that it provides enough of a surface area to modify what I need to (`aria-label` declarations are helpful here).
 
 [`has()`](https://developer.mozilla.org/en-US/docs/Web/CSS/:has) may also help out a lot when working upwards and outwards from an attribute selector, as well. Given its potential capability, I am honestly surprised it was greenlit as a standard in our current [anticompetitive](https://www.404media.co/youtube-says-new-5-second-video-load-delay-is-supposed-to-punish-ad-blockers-not-firefox-users/), [user-hostile](https://arstechnica.com/gadgets/2023/11/google-chrome-will-limit-ad-blockers-starting-june-2024/) environment.
 
@@ -129,13 +139,13 @@ Because of the choices these platforms made, I typically need to find an errant,
 
 I’ve made specific tweaks to Mastodon’s UI to reflect my own particular needs. I’ve [removed the bookmark button](https://gist.github.com/ericwbailey/dab7fa46fc03beaa011abc5864a49ddc#file-mastodon-css-L571) from posts, as I don’t use that feature. Same for some other [primary navigation options, as well as notification banners](https://gist.github.com/ericwbailey/dab7fa46fc03beaa011abc5864a49ddc#file-mastodon-css-L64) that refuse to stay dismissed.
 
-I’ve also made some other adjustments to help how my brain likes to process this kind of visual information. 
+I’ve also made some other adjustments to help how my brain likes to process this kind of visual information.
 
-One tweak is to [set a maximum width for post content and](https://gist.github.com/ericwbailey/dab7fa46fc03beaa011abc5864a49ddc#file-mastodon-css-L701) a more legible (to me) line height. Another is to visually de-emphasize secondary content such as [timestamps](https://gist.github.com/ericwbailey/dab7fa46fc03beaa011abc5864a49ddc#file-mastodon-css-L601) and [the hashtag bar](https://gist.github.com/ericwbailey/dab7fa46fc03beaa011abc5864a49ddc#file-mastodon-css-L712) so as to call better attention to actual post content. 
+One tweak is to [set a maximum width for post content and](https://gist.github.com/ericwbailey/dab7fa46fc03beaa011abc5864a49ddc#file-mastodon-css-L701) a more legible (to me) line height. Another is to visually de-emphasize secondary content such as [timestamps](https://gist.github.com/ericwbailey/dab7fa46fc03beaa011abc5864a49ddc#file-mastodon-css-L601) and [the hashtag bar](https://gist.github.com/ericwbailey/dab7fa46fc03beaa011abc5864a49ddc#file-mastodon-css-L712) so as to call better attention to actual post content.
 
 I also made more sweeping layout adjustments that work in conjunction with these smaller modifications. This creates what I consider a more minimal and harmonious overall experience, one that aids in my reading and comprehension.
 
-In this way, [my CSS is an interface](https://ericwbailey.website/published/your-css-is-an-interface/). 
+In this way, [my CSS is an interface](https://ericwbailey.website/published/your-css-is-an-interface/).
 
 I am able to extensively modify my instance’s UI to suit my specific needs because of **deliberate architectural decisions** Mastodon’s maintainers have made. Anyone else with enough time, dedication, and knowledge can do the same. And that’s pretty damn cool.
 
@@ -143,7 +153,7 @@ I am able to extensively modify my instance’s UI to suit my specific needs bec
 
 [Elk](https://github.com/elk-zone/elk) is an alternate client service for Mastodon. My visual styling choices look a lot like many, but not all of the choices that they have made.
 
-I also wanted to remove some complication and mental overhead from my social media efforts. Occasionally updating a stylesheet I control is a lot less work and risk surface area than managing an entirely separate client. 
+I also wanted to remove some complication and mental overhead from my social media efforts. Occasionally updating a stylesheet I control is a lot less work and risk surface area than managing an entirely separate client.
 
 Other people might be into doing this sort of thing, and that’s totally fine! It’s just not for me.
 
@@ -160,7 +170,7 @@ You can also tweak the code I wrote. I might suggest playing around with [the Cu
 
 ## Why is this saved in a Gist?
 
-The reason this code is saved in a Gist and not a full-blown project repository is that I’m not really interested in supporting issues or enhancements. 
+The reason this code is saved in a Gist and not a full-blown project repository is that I’m not really interested in supporting issues or enhancements.
 
 I’ve got enough on my plate already, and turning this effort an unpaid part time job is not a priority. I think this is also totally fine, despite some folks’ weird notions around demanding free labor from others.
 
@@ -190,7 +200,7 @@ Maybe you could blog about it instead!
 
 ## Well, then where will you go from here?
 
-I’m mostly done creating and editing these styles. 
+I’m mostly done creating and editing these styles.
 
 If there’s [a significant change to the Mastodon UI](https://joinmastodon.org/roadmap) I’ll likely update [the Gist](https://gist.github.com/ericwbailey/dab7fa46fc03beaa011abc5864a49ddc) to accommodate it. Until then it might get a nudge here or a tweak there, but probably nothing major.
 
