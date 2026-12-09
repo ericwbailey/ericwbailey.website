@@ -21,7 +21,7 @@ eleventyNavigation:
 
 <div class="warning">
   <p>
-    Update: <a href="https://blog.joinmastodon.org/2026/12/mastodon-5.0/">Mastodon overhauled its UI in early December of 2026</a>, and my <a href="https://blog.joinmastodon.org/2026/12/mastodon-5.0/">new set of styling instructions is far terser</a> due to this change. Here's how it looks now:
+    Update: <a href="https://blog.joinmastodon.org/2026/12/mastodon-5.0/">Mastodon overhauled its UI in early December of 2026</a>, and my <a href="https://gist.github.com/ericwbailey/545648a647f83729064c7f077edee307">new set of styling instructions is far terser</a> due to this change. Here's how it looks now:
     <img
       style="margin-top: 2rem;"
       alt="Mastodon's home feed UI, with a mininal dark text on a white background treatment. Borders and background colors have been removed to make the experience even more minimal-looking and accentuate the feed content. The sidebar has had navigation options removed to make its utility more focused. Cropped screenshot"
