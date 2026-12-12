@@ -122,7 +122,7 @@ At the end of the day it is a court—and not you—that decides whether or not 
 1. There is also plenty of [precedent in the private sector in the United States](https://en.wikipedia.org/wiki/National_Federation_of_the_Blind_v._Target_Corp.) to draw from, and also
 2. WCAG helps inform how to avoid many forms of barriers in digital experiences.
 
-I am not going to say that you are choosing to break the law when you lead with an inaccessible default. However, I will say that a jury might.
+I am not going to say that you are choosing to break the law when you lead with an inaccessible default. However, I will say that [a jury might](https://designworklife.com/how-legal-action-against-social-platforms-holds-designers-liable/).
 
 ## Where do you want to place the burden?
 
