@@ -10,6 +10,9 @@ A [project backlog](https://github.com/ericwbailey/ericwbailey.website/projects/
 - Design updates
 - Performance optimizations
 
+## v1.5.114 - 2026-12-15
+- Add [User preferences, exclusion, and understanding what you’re deciding](https://ericwbailey.website/published/how-i-think-about-providing-advice-and-guidance-as-an-accessibility-designer/)
+
 ## v1.5.113 - 2026-12-02
 - Add [User preferences, exclusion, and understanding what you’re deciding](https://ericwbailey.website/published/user-preferences-exclusion-and-understanding-what-youre-deciding/)
 
