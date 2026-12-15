@@ -99,7 +99,7 @@ I was prioritizing conformance because it was a non-negotiable requirement for t
 
 I was also [building the plane as I was flying it](https://en.wiktionary.org/wiki/build_the_plane_while_flying_it), as I was the first designer the organization had hired. The only real design conventions were the ones I set up, and they all exclusively prioritized conformance and legibility.
 
-This meant providing source data tables to support charts and graphs, descriptive alt text, and a solid heading structure. It also meant setting up standards for maximum content widths, line height, minimum font size, etc.
+This meant providing source data tables to support charts and graphs, descriptive alt text, and solid heading structures. It also meant setting up standards for maximum content widths, line height, minimum font size, etc.
 
 ### Product consultant
 
@@ -119,11 +119,9 @@ Here’s how I would show up as a product consultant. In this case I was a desig
 
 Opinion occupies the majority, in that we were typically employed to create new experiences or completely rethink existing ones. This means that we would help to establish conventions through the design exploration process, and I’d try and bake as much conformance-related considerations in as possible.
 
-I consider good design to be accessible design, so my decisions would often stem from a place of conformance. That was not always explicitly communicated or codified, however.
+I consider good design to be accessible design, so my decisions would often stem from a place of conformance. That was not always explicitly communicated or codified, however. This was because I knew I wouldn’t be around forever to help steward the experience, and that defaults seldom get questioned when implemented.
 
-I also had a lot more leverage as an external consultant than when working in-house. I’d usually take advantage of that to set up better defaults at the foundational layer. This was often born of knowing I wouldn’t be around forever to help steward the experience, and that defaults seldom get questioned when implemented.
-
-Examples here would be:
+I also had a lot more leverage as an external consultant than when working in-house. I’d usually take advantage of that to set up better defaults at the foundational layer. Examples here would be:
 
 - Creating brand color palettes that support minimum contrast thresholds,
 - Using relative units for product typography, components,
@@ -151,7 +149,7 @@ When I first started out, my strategy was this:
   </picture>
 </div>
 
-To me, **not needing to rely on a conformance mindset is indicative of a mature accessibility practice** and a healthy way of working and. We were looked to for our expertise, and included proactively in platform and feature work.
+To me, **not needing to rely on a conformance mindset is indicative of a mature accessibility practice** and is a healthy way of working. We were looked to for our expertise, and included proactively in platform and feature work.
 
 This way of working followed deep investment in the accessibility team. There were also top-down mandates that needed to be followed, as well as larger organizational-level accountability metrics and incentives. All of these are vital to have if you want your accessibility practice to be effective.
 
@@ -172,7 +170,7 @@ This was the best job I’ve ever had, up until it wasn’t.
 
 On a long enough timeline most organizations figure out they can wriggle out of their own self-imposed mandates. It is an unfortunate and common thing for accessibility practices, and GitHub was no different.
 
-This was combined with an inarticulate frenetic push for total AI adoption, where its use became the only metric that was valued. This was coupled with a manager who both distanced themselves from accessibility in order to try and protect their career, and also tried to not-so-subtly replace me with [the agent I architected](https://blog.github.com/ai-and-ml/github-copilot/building-a-general-purpose-accessibility-agent-and-what-we-learned-in-the-process/).
+This was combined with an inarticulate and frenetic push for total AI adoption, where its use became the only metric that was valued. On top of that, my manager both distanced themselves from accessibility in order to try and protect their career, and also tried to not-so-subtly replace me with [the agent I architected](https://blog.github.com/ai-and-ml/github-copilot/building-a-general-purpose-accessibility-agent-and-what-we-learned-in-the-process/).
 
 Here, accessibility became a performative, lip-service practice and my tactics had to adapt:
 
@@ -190,11 +188,11 @@ Here, accessibility became a performative, lip-service practice and my tactics h
 
 **Conformance became the priority** via [the lens of harm reduction](https://ericwbailey.website/published/harm-reduction-principles-for-digital-accessibility-practitioners/). You can only help people that want to be helped, and I was boxed in. Trying to figure out ways to keep a minimum baseline of accessible across an ever-increasing surface area of vibe-coded products and features became the name of the game.
 
-I also think [one of AI’s functions is an accountability sink](https://www.theatlantic.com/podcasts/2026/06/how-to-think-about-ai-before-its-too-late/687644/#:~:text=Doctorow%3A%20Yeah,fault,-%2E), and this definitely impacts accessibility efforts here. That is a different post for a different day, however.
+I also think [one of AI’s functions is an accountability sink](https://www.theatlantic.com/podcasts/2026/06/how-to-think-about-ai-before-its-too-late/687644/#:~:text=Doctorow%3A%20Yeah,fault,-%2E), and this definitely impacts accessibility efforts. That is a different post for a different day, however.
 
 ## That’s all well and good, but why are you telling me this?
 
-Most organizations still functionally operate in silos, despite thinking they may not. Here, know that **how you are perceived is often shaped by how your efforts manifest** as artifacts others engage with.
+Most organizations still functionally operate in silos, despite thinking they may not. Here, know that **how you are perceived is often shaped by how your efforts manifest**.
 
 Additionally, most organizations introduction to accessibility also stems from a terrible first impression. Someone you have never heard of tells you all your hard work is bad via a set of inscrutable rules you’ve never heard of, and then you get a pile of difficult bugs to fix and designs that need updating.
 
@@ -211,13 +209,13 @@ We are more than just the person who gripes about color contrast ratios or draws
 
 Because of this, **successful accessibility designers operate like consultants**.
 
-They need to **observe organizational processes and dynamics and adapt their strategy** to effectively address the negative perception each part of the organization might have when engaging with them. This adaptive act of making allies and smoothing out rough edges is all in the service of a vital outcome: enabling disabled people to use your digital experience.
+They need to **observe organizational processes and dynamics and adapt their strategies** to effectively address the negative perception each part of the organization might have when engaging with them. This adaptive act of making allies and smoothing out rough edges is all in the service of a vital outcome: enabling disabled people to use your digital experience.
 
 ## In-house accessibility designer, redux
 
-I am once again serving as an accessibility designer, working on a complex “system-of-systems” design system.
+I am once again serving as an accessibility designer, this time working on a complex “system-of-systems” design system.
 
-The conversation about disagreement made me realized I carried my last method of thinking forward, despite it not serving me. I’m now operating more like this:
+The conversation about disagreement made me realize I carried my last method of thinking forward, despite it not serving me. I’m now operating more like this:
 
 <div class="centered-media-outer">
   <picture class="centered-media-inner-3">
@@ -231,7 +229,7 @@ The conversation about disagreement made me realized I carried my last method of
   </picture>
 </div>
 
-I think that’s a healthy spot to be. Working with, and on the design system with a mind to both conformance and usability. But also an environment where my opinions as a specialist designer are considered and incorporated.
+I think that’s a healthy spot to be. Working with, and on the design system with a mind to both conformance and usability. But also in an environment where my opinions as a specialist designer are considered and incorporated.
 
 ## Wrapping up
 
