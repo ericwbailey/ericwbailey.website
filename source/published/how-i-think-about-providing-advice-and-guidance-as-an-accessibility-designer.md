@@ -163,7 +163,7 @@ The examples here are all [high water marks](https://idioms.thefreedictionary.co
 - [Lists of Issues, Sub-Issues, and Commits](https://ericwbailey.website/published/githubs-updated-commits-page-and-the-interactive-list-component/),
 - [Data tables](https://primer.style/product/components/data-table/), and
 - [Link underlines](https://ericwbailey.website/published/github-now-has-a-setting-to-underline-links/),
-- `[ACCESSIBILITY.md](https://ericwbailey.website/published/github-repository-landing-pages-now-show-an-accessibility-tab-if-provided/)` [support](https://ericwbailey.website/published/github-repository-landing-pages-now-show-an-accessibility-tab-if-provided/),
+- [`ACCESSIBILITY.md` support](https://ericwbailey.website/published/github-repository-landing-pages-now-show-an-accessibility-tab-if-provided/),
 - A lot of fixes for [customer-reported issues](https://blog.github.com/changelog/2024-09-23-heading-elements-added-to-project-board-views/) that had a direct impact on their quality of life.
 
 #### Towards the end
