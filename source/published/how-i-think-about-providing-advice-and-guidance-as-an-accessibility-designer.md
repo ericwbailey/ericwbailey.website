@@ -41,7 +41,7 @@ I like to think of there being three main ways I evaluate and provide feedback a
 
 Feedback is provided as objectively as possible via what the Web Content Accessibility Guidelines  (<abbr>WCAG</abbr>) allows and does not allow.
 
-This mindset is effectively purely legally-minded. Here, I’m thinking about what creates legal liability, as well as how to provide letter-of-the law fixes.
+This mindset is effectively purely legally-minded. Here, I’m thinking about what creates legal liability, as well as how to provide letter-of-the-law fixes.
 
 It’s a very audit-based mindset where immediate problems get immediate solutions. As an example, I might instruct a developer to use an explicit `for`/`id` pairing on their `label` and `input` elements addresses WCAG success criterion [1.3.1 Info and Relationships](https://www.w3.org/WAI/WCAG22/Understanding/info-and-relationships.html) and [SC 4.1.2 Name, Role, Value](https://www.w3.org/WAI/WCAG22/Understanding/name-role-value.html).
 
