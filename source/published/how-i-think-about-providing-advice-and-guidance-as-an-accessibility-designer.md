@@ -1,6 +1,6 @@
 ---
 layout: "layouts/post.njk"
-title: how-i-think-about-providing-advice-and-guidance-as-an-accessibility-designer
+title: How I think about providing advice and guidance as an accessibility designer
 source: ericwbailey.website
 excerpt: "Accessibility designers operate, proactively laterally, and holistically across an organization"
 date: 2026-12-15
