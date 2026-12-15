@@ -84,7 +84,7 @@ I became aware of web accessibility when working one of my first design jobs. Th
 It was here I learned about both WCAG’s existence and its success criterion. I did not have the mental framework this post discusses formed yet, but with the gift of hindsight my approach would look something like this:
 
 <div class="centered-media-outer">
-  <picture class="centered-media-inner-1">
+  <picture class="centered-media-inner-3">
     <source
       media="(prefers-color-scheme: dark)"
       srcset="{{ '/img/posts/how-i-think-about-providing-advice-and-guidance-as-an-accessibility-designer/tiny-baby-designer-on-dark.svg' | url }}">
@@ -106,7 +106,7 @@ This meant providing source data tables to support charts and graphs, descriptiv
 Here’s how I would show up as a product consultant. In this case I was a designer who was passionate about accessibility, and not an accessibility designer:
 
 <div class="centered-media-outer">
-  <picture class="centered-media-inner-1">
+  <picture class="centered-media-inner-3">
     <source
       media="(prefers-color-scheme: dark)"
       srcset="{{ '/img/posts/how-i-think-about-providing-advice-and-guidance-as-an-accessibility-designer/product-consultant-on-dark.svg' | url }}">
@@ -140,7 +140,7 @@ I was hired by GitHub to work on helping to make their platform accessible. This
 When I first started out, my strategy was this:
 
 <div class="centered-media-outer">
-  <picture class="centered-media-inner-1">
+  <picture class="centered-media-inner-3">
     <source
       media="(prefers-color-scheme: dark)"
       srcset="{{ '/img/posts/how-i-think-about-providing-advice-and-guidance-as-an-accessibility-designer/accessibility-designer-good-times-on-dark.svg' | url }}">
@@ -177,7 +177,7 @@ This was combined with an inarticulate frenetic push for total AI adoption, wher
 Here, accessibility became a performative, lip-service practice and my tactics had to adapt:
 
 <div class="centered-media-outer">
-  <picture class="centered-media-inner-1">
+  <picture class="centered-media-inner-3">
     <source
       media="(prefers-color-scheme: dark)"
       srcset="{{ '/img/posts/how-i-think-about-providing-advice-and-guidance-as-an-accessibility-designer/accessibility-designer-bad-times-on-dark.svg' | url }}">
@@ -220,7 +220,7 @@ I am once again serving as an accessibility designer, working on a complex “sy
 The conversation about disagreement made me realized I carried my last method of thinking forward, despite it not serving me. I’m now operating more like this:
 
 <div class="centered-media-outer">
-  <picture class="centered-media-inner-1">
+  <picture class="centered-media-inner-3">
     <source
       media="(prefers-color-scheme: dark)"
       srcset="{{ '/img/posts/how-i-think-about-providing-advice-and-guidance-as-an-accessibility-designer/accessibility-designer-redux-on-dark.svg' | url }}">
