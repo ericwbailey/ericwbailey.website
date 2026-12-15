@@ -25,6 +25,9 @@ furtherReading:
   - title: "Class Action Lawsuit Claims Roku Illegally Collects, Distributes Children’s Personal Data"
     source: "ClassAction.org"
     url: https://www.classaction.org/news/class-action-lawsuit-claims-roku-illegally-collects-distributes-childrens-personal-data
+  - title: Researcher exposes how Hisense smart TVs fingerprint what you watch every 2.7 seconds, from PS5 games to Google TV — even with Personalized Ads disabled, units send 72-bit audio codes and permanent device IDs to Nexxen
+    source: "Tom's Hardware"
+    url: https://www.tomshardware.com/service-providers/tv-providers/researcher-exposes-how-hisense-smart-tvs-fingerprint-what-you-watch-every-2-7-seconds-from-ps5-games-to-google-tv-even-with-personalized-ads-disabled-units-send-72-bit-audio-codes-and-permanent-device-ids-to-nexxen
 series:
   next:
     - title: "I love my slightly smart TV"
