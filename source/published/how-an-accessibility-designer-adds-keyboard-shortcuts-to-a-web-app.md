@@ -19,6 +19,9 @@ series:
   previous:
     - title: "Basic keyboard shortcut support for focused links"
       url: https://ericwbailey.website/published/basic-keyboard-shortcut-support-for-focused-links/
+  next:
+    - title: The case for an accessibility designer vibe coding when all his coworkers are also vibe coding
+      url: https://ericwbailey.website/published/the-case-for-an-accessibility-designer-vibe-coding-when-all-his-coworkers-are-also-vibe-coding/
 eleventyNavigation:
   key: {{ title }}
   parent: {{ year }}

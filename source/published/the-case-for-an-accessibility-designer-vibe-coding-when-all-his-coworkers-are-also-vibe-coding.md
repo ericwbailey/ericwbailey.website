@@ -27,6 +27,10 @@ furtherReading:
 share:
   facebookDescription: "A chat input that contains the text, 'Replace span elements with role equals button declared on them with button elements'."
   twitterDescription: "A chat input that contains the text, 'Replace span elements with role equals button declared on them with button elements'."
+series:
+  previous:
+    - title: "How an accessibility designer adds keyboard shortcuts to a web app"
+      url: https://ericwbailey.website/published/how-an-accessibility-designer-adds-keyboard-shortcuts-to-a-web-app/
 eleventyNavigation:
   key: {{ title }}
   parent: {{ year }}
