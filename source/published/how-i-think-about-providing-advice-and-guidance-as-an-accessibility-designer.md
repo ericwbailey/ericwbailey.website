@@ -43,7 +43,7 @@ Feedback is provided as objectively as possible via what the Web Content Accessi
 
 This mindset is effectively purely legally-minded. Here, I’m thinking about what creates legal liability, as well as how to provide letter-of-the-law fixes.
 
-It’s a very audit-based mindset where immediate problems get immediate solutions. As an example, I might instruct a developer to use an explicit `for`/`id` pairing on their `label` and `input` elements addresses WCAG success criterion [1.3.1 Info and Relationships](https://www.w3.org/WAI/WCAG22/Understanding/info-and-relationships.html) and [SC 4.1.2 Name, Role, Value](https://www.w3.org/WAI/WCAG22/Understanding/name-role-value.html).
+It’s a very audit-based mindset where immediate problems get immediate solutions. As an example, I might instruct a developer to use an explicit `for`/`id` pairing on their `label` and `input` elements to addresses WCAG success criterion [1.3.1 Info and Relationships](https://www.w3.org/WAI/WCAG22/Understanding/info-and-relationships.html) and [SC 4.1.2 Name, Role, Value](https://www.w3.org/WAI/WCAG22/Understanding/name-role-value.html).
 
 ### Conventions
 
@@ -153,7 +153,7 @@ To me, **not needing to rely on a conformance mindset is indicative of a mature 
 
 This way of working followed deep investment in the accessibility team. There were also top-down mandates that needed to be followed, as well as larger organizational-level accountability metrics and incentives. All of these are vital to have if you want your accessibility practice to be effective.
 
-Furthermore, we ran a charm campaign early on to explain **the vital why behind why the advice and feedback we provided**. This means we didn’t have to fall back on conformance, what I detestably call being the “fun police.”
+Furthermore, we ran a [charm campaign](https://www.vocabulary.com/dictionary/charm%20campaign) early on to explain **the vital why behind why the advice and feedback we provided**. This means we didn’t have to fall back on conformance, what I detestably call being the “fun police.”
 
 The examples here are all [high water marks](https://idioms.thefreedictionary.com/high-water+mark) of my career:
 
@@ -194,7 +194,7 @@ I also think [one of AI’s functions is an accountability sink](https://www.the
 
 Most organizations still functionally operate in silos, despite thinking they may not. Here, know that **how you are perceived is often shaped by how your efforts manifest**.
 
-Additionally, most organizations introduction to accessibility also stems from a terrible first impression. Someone you have never heard of tells you all your hard work is bad via a set of inscrutable rules you’ve never heard of, and then you get a pile of difficult bugs to fix and designs that need updating.
+Additionally, most organizations introduction to accessibility also stems from a terrible first impression: Someone you have never heard of tells you all your hard work is bad via a set of inscrutable rules you’ve never heard of, and then you get a pile of difficult bugs to fix and designs that need updating.
 
 Speaking in generalities:
 
