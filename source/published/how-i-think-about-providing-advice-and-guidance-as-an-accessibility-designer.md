@@ -59,7 +59,7 @@ This recommendation will involve pointing them to the design system for this new
 
 - Forbids only using color to indicate an error,
 - Uses the proper ARIA declarations to help announce the error state, as well as the the error message to screen readers,
-- Will be listed as part of a roll of all invalid input after form submission,
+- Will be listed as part of a rollup of all invalid input after form submission,
 - Supports forced color mode, and
 - Has many other small-but-important tweaks and updates that have accumulated over time.
 
